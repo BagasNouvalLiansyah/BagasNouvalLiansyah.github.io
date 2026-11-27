@@ -80,3 +80,35 @@ box-shadow:0 15px 40px rgba(63,156,255,.45);
   .hero-highlights{grid-template-columns:repeat(2,1fr)}
   .language-row{grid-template-columns:1fr}
 }
+
+/* Training list */
+.training{margin-top:28px;border:1px solid var(--line);border-radius:18px;padding:28px 32px;background:rgba(255,255,255,.015)}
+.training h3{font:600 20px "Space Grotesk";margin-bottom:16px}
+.training-list{display:flex;flex-wrap:wrap;gap:9px}
+.training-list span{font-size:10px;color:var(--muted);padding:8px 11px;border:1px solid var(--line);border-radius:100px}
+
+/* Activity documentation galleries */
+.documentation{margin-top:1.5rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12)}
+.doc-heading{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:.8rem}
+.doc-heading span{font-size:.62rem;letter-spacing:.18em;font-weight:700;color:var(--accent,#68aaff)}
+.doc-heading small{font-size:.68rem;color:var(--muted,#9aa7b8)}
+.doc-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem}
+.doc-thumb{display:block;overflow:hidden;border:1px solid rgba(255,255,255,.12);border-radius:10px;background:rgba(255,255,255,.04);aspect-ratio:4/3}
+.doc-thumb img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .35s ease}
+.doc-thumb:hover img{transform:scale(1.055)}
+@media(max-width:900px){.doc-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.doc-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}.doc-heading{align-items:flex-start;flex-direction:column;gap:.25rem}.documentation{margin-top:1.1rem}}
+
+/* Certificate evidence gallery */
+.cert-proof{display:block;margin-top:18px;color:var(--accent,#69b7ff);font-size:.72rem;letter-spacing:.04em;text-decoration:none}
+.cert-proof img{display:block;width:100%;height:145px;object-fit:cover;object-position:center;border:1px solid rgba(255,255,255,.14);border-radius:8px;margin-bottom:9px;transition:transform .25s ease,opacity .25s ease}
+.cert-proof:hover img{transform:translateY(-2px);opacity:.9}
+.cert-proof span{display:inline-block}
+@media(max-width:700px){.cert-proof img{height:auto;max-height:190px;object-fit:contain;background:#fff}}
+
+/* Final content refinements */
+.about-copy p{line-height:1.9}
+.facts>div b{line-height:1.65}
+.certs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.cert-proof img{height:190px;object-fit:contain;background:#fff}
+@media(max-width:700px){.certs{grid-template-columns:1fr}.cert-proof img{height:auto;max-height:240px;object-fit:contain}}
