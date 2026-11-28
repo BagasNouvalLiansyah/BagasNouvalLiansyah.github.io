@@ -112,3 +112,19 @@ box-shadow:0 15px 40px rgba(63,156,255,.45);
 .certs{grid-template-columns:repeat(2,minmax(0,1fr))}
 .cert-proof img{height:190px;object-fit:contain;background:#fff}
 @media(max-width:700px){.certs{grid-template-columns:1fr}.cert-proof img{height:auto;max-height:240px;object-fit:contain}}
+
+
+/* Training and certification separation */
+.training-bullets{margin:0;padding-left:1.2rem;display:grid;gap:.55rem}
+.training-bullets li{padding-left:.25rem;color:var(--text,#e8edf5);font-size:.9rem;line-height:1.6}
+.training-proof-card{margin-top:1.5rem;max-width:680px}
+.credentials-group{margin-top:1.5rem}
+.credentials-group .certs{margin-top:1rem}
+.certificate-note{margin-top:1rem;color:var(--muted);font-size:.72rem;line-height:1.7}
+
+/* Additional training certificate cards */
+.training-cert-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.4rem}
+.training-cert-grid .cert{min-width:0}
+.cert-extra-proof{display:inline-block;margin-top:.4rem;color:var(--accent,#69b7ff);font-size:.72rem;text-decoration:none}
+.cert-extra-proof:hover{text-decoration:underline}
+@media(max-width:700px){.training-cert-grid{grid-template-columns:1fr}}

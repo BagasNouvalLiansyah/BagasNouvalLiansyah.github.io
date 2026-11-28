@@ -52,3 +52,11 @@ Certificate evidence is stored in `assets/certificates/`. The duplicate Prime Mi
 
 ## Certificates
 Certificate evidence is displayed as image previews in the Certifications section. The BNSP item is presented accurately as an assessment result (COMPETENT), not as an issued certificate.
+
+
+## Update — Training & Certifications
+- Training and certification/competency credentials are now presented in separate groups.
+- Training list follows the supplied reference image.
+- Certification entries follow the supplied reference: CCNA, Teknisi Madya Jaringan Komputer (BNSP, 2026–2029), and TOEFL Prediction Test (score 637).
+- Available certificate/assessment images are displayed as clickable proof images.
+- The PM AET certificate image was not included in the supplied ZIP, so it is not represented by an unrelated activity photo. Add the actual certificate image to `assets/certificates/` and link it from the certificates section when available.
